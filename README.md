@@ -8,7 +8,7 @@
 
 Este repositório reúne o protótipo do meu portfólio pessoal. Ele foi pensado para apresentar minha trajetória como estudante de Engenharia da Computação, minhas habilidades em desenvolvimento e projetos que construí do banco de dados à interface.
 
-Atualmente, tenho 19 anos e curso o 2º período de Engenharia da Computação. Tenho interesse em desenvolver sistemas úteis, unindo lógica de back-end e interfaces claras para as pessoas que vão utilizá-las.
+Atualmente, tenho 20 anos e curso o 2º período de Engenharia da Computação. Tenho interesse em desenvolver sistemas úteis, unindo lógica de back-end e interfaces claras para as pessoas que vão utilizá-las.
 
 ## Protótipo no Figma
 
@@ -65,3 +65,22 @@ Os prints utilizados na entrega estão na pasta [`prints`](prints/):
 ---
 
 Desenvolvido por **Lucas Silva Lima**.
+
+## Código React e execução
+
+O projeto também inclui a implementação React na pasta `src`. Para executá-lo, instale Node.js e pnpm e rode:
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Abra o endereço informado no terminal. O projeto usa React Router para navegação, Tailwind para componentes de interface, Context para compartilhar o tema e `localStorage` para guardar a preferência. Na página Habilidades, a API pública do GitHub fornece dados do perfil.
+
+## Organização e reflexão
+
+As páginas ficam em `src/pages`, os componentes reutilizáveis em `src/components`, as requisições em `src/services`, o contexto em `src/contexts` e os hooks em `src/hooks`.
+
+Separar páginas, componentes e serviços facilita encontrar e alterar o código. Os componentes podem ser reaproveitados em diferentes páginas, e a comunicação com a API fica concentrada em um lugar, o que torna a manutenção mais simples conforme o projeto cresce.
+
+[Ver o portfólio publicado](https://portifolio-ten-chi-63.vercel.app/)
